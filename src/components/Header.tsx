@@ -22,7 +22,7 @@ export function Header() {
         <Link to="/" className="flex shrink-0 items-center" onClick={() => setOpen(false)}>
           <img
             src={omegaflowLogo.url}
-            alt="Omegaflow Solutions"
+            alt="Omegaflow Innovations"
             className="h-7 w-auto object-contain sm:h-8"
           />
         </Link>

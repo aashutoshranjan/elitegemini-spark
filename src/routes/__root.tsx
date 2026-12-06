@@ -79,17 +79,17 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Omegaflow Solutions — AI & Software Development, Bangalore" },
+      { title: "Omegaflow Innovations — AI & Software Development, Bangalore" },
       {
         name: "description",
         content:
-          "Omegaflow Solutions is a Bangalore-based AI, custom software, cloud and digital transformation company serving startups, SMEs and enterprises.",
+          "Omegaflow Innovations is a Bangalore-based AI, custom software, cloud and digital transformation company serving startups, SMEs and enterprises.",
       },
-      { name: "author", content: "Omegaflow Solutions" },
-      { name: "application-name", content: "Omegaflow Solutions" },
+      { name: "author", content: "Omegaflow Innovations" },
+      { name: "application-name", content: "Omegaflow Innovations" },
       { name: "robots", content: "index, follow" },
       { property: "og:type", content: "website" },
-      { property: "og:site_name", content: "Omegaflow Solutions" },
+      { property: "og:site_name", content: "Omegaflow Innovations" },
       { property: "og:locale", content: "en_IN" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
@@ -110,8 +110,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         children: JSON.stringify({
           "@context": "https://schema.org",
           "@type": "Organization",
-          name: "Omegaflow Solutions",
-          alternateName: "Omegaflow",
+          name: "Omegaflow Innovations",
           url: "https://omegaflow.in",
           email: "support@omegaflow.in",
           foundingDate: "2017",
@@ -133,8 +132,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         children: JSON.stringify({
           "@context": "https://schema.org",
           "@type": "WebSite",
-          name: "Omegaflow Solutions",
-          alternateName: "Omegaflow",
+          name: "Omegaflow Innovations",
           url: "https://omegaflow.in",
         }),
       },

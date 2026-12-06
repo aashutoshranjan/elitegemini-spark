@@ -17,13 +17,13 @@ import { GlassCard, Section, SectionHeading, Eyebrow } from "../components/ui-ki
 export const Route = createFileRoute("/services")({
   head: () => ({
     meta: [
-      { title: "AI, Cloud & Software Services | Omegaflow Solutions" },
+      { title: "AI, Cloud & Software Services | Omegaflow Innovations" },
       {
         name: "description",
         content:
-          "Explore AI, machine learning, custom software, cloud, DevOps, web, mobile, data and cybersecurity services from Omegaflow Solutions.",
+          "Explore AI, machine learning, custom software, cloud, DevOps, web, mobile, data and cybersecurity services from Omegaflow Innovations.",
       },
-      { property: "og:title", content: "Omegaflow Solutions Services — AI, Cloud & Software" },
+      { property: "og:title", content: "Omegaflow Innovations Services — AI, Cloud & Software" },
       {
         property: "og:description",
         content:

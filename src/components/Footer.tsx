@@ -16,7 +16,7 @@ export function Footer() {
           <div>
             <img
               src={omegaflowLogo.url}
-              alt="Omegaflow Solutions"
+              alt="Omegaflow Innovations"
               className="h-12 w-auto object-contain"
             />
             <p className="mt-4 text-sm leading-relaxed text-muted-foreground">
@@ -81,7 +81,7 @@ export function Footer() {
                 e.preventDefault();
                 if (!email.includes("@")) return toast.error("Enter a valid email address");
                 setEmail("");
-                toast.success("You're subscribed to the Omegaflow Solutions briefing.");
+                toast.success("You're subscribed to the Omegaflow Innovations briefing.");
               }}
             >
               <input
@@ -107,7 +107,7 @@ export function Footer() {
         </div>
 
         <div className="mt-10 flex flex-col gap-2 border-t border-glass-border pt-6 text-xs text-muted-foreground sm:flex-row sm:items-center sm:justify-between">
-          <p>© {new Date().getFullYear()} Omegaflow Solutions Pvt. Ltd. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} Omegaflow Innovations Pvt. Ltd. All rights reserved.</p>
           <p>Bengaluru · Karnataka · India</p>
         </div>
       </div>

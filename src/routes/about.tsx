@@ -5,13 +5,13 @@ import { GlassCard, Section, SectionHeading, Eyebrow } from "../components/ui-ki
 export const Route = createFileRoute("/about")({
   head: () => ({
     meta: [
-      { title: "About Omegaflow Solutions | Bangalore AI Company" },
+      { title: "About Omegaflow Innovations | Bangalore AI Company" },
       {
         name: "description",
         content:
-          "Discover the story, values and leadership behind Omegaflow Solutions, a Bangalore-based AI and software development company.",
+          "Discover the story, values and leadership behind Omegaflow Innovations, a Bangalore-based AI and software development company.",
       },
-      { property: "og:title", content: "About Omegaflow Solutions" },
+      { property: "og:title", content: "About Omegaflow Innovations" },
       {
         property: "og:description",
         content:
@@ -69,7 +69,7 @@ function About() {
               Built in the <span className="text-gradient">Silicon Valley of India</span>
             </h1>
             <p className="mt-6 text-lg leading-relaxed text-muted-foreground">
-              Omegaflow Solutions began in 2017 with four engineers in an Ashok Nagar walk-up and
+              Omegaflow Innovations began in 2017 with four engineers in an Ashok Nagar walk-up and
               a stubborn belief: enterprise software should feel like consumer software and reason
               like a domain expert.
             </p>

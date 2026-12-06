@@ -26,13 +26,13 @@ import { GlassCard, Section, SectionHeading, Eyebrow } from "../components/ui-ki
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Omegaflow Solutions | AI & Software Company in Bangalore" },
+      { title: "Omegaflow Innovations | AI & Software Company in Bangalore" },
       {
         name: "description",
         content:
-          "Omegaflow Solutions builds custom AI, cloud, data and enterprise software solutions for startups, SMEs and enterprises from Bangalore, India.",
+          "Omegaflow Innovations builds custom AI, cloud, data and enterprise software solutions for startups, SMEs and enterprises from Bangalore, India.",
       },
-      { property: "og:title", content: "Omegaflow Solutions | AI & Software Company" },
+      { property: "og:title", content: "Omegaflow Innovations | AI & Software Company" },
       {
         property: "og:description",
         content:
@@ -98,7 +98,7 @@ const clients = [
 const testimonials = [
   {
     quote:
-      "Omegaflow Solutions rebuilt our claims engine around an LLM pipeline. Processing time dropped from 4 days to 40 minutes.",
+      "Omegaflow Innovations rebuilt our claims engine around an LLM pipeline. Processing time dropped from 4 days to 40 minutes.",
     name: "Ananya Rao",
     role: "CTO, Medhya Health",
   },
@@ -477,7 +477,7 @@ function Home() {
 
       <Section>
         <SectionHeading
-          eyebrow="Why Omegaflow Solutions"
+          eyebrow="Why Omegaflow Innovations"
           title={
             <>
               Chosen for <span className="text-gradient">rigour</span>, retained for results
